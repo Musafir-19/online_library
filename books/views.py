@@ -20,5 +20,3 @@ class BookListViewAPI(generics.ListAPIView):
 class BookDetailViewAPI(generics.RetrieveAPIView):
     queryset = Book.objects.all()
     serializer_class = BookSerializer
-
-##

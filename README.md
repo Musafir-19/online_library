@@ -1,6 +1,6 @@
 ## Library
 
-## Implemented on the website:
+### Implemented on the website:
 #### - Registration
 #### - Login and logout
 #### - Database for tracking availability of physical books
